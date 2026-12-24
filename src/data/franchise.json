@@ -1,0 +1,26 @@
+{
+  "name": "Terai Tigers",
+  "shortName": "TERAI TIGERS",
+  "logo": null,
+  "description": "One franchise. Multiple seasons. One legacy. Terai Tigers brings championship ambition and the spirit of the Terai to every campaign.",
+  "tournament": "Terai Premier League",
+  "organizer": "TCC Samaj",
+  "contact": {
+    "email": null,
+    "phone": null
+  },
+  "socials": [],
+  "navigation": [
+    "Home",
+    "About",
+    "Squad",
+    "Matches",
+    "Management",
+    "Achievements",
+    "Gallery",
+    "Sponsors",
+    "Contact"
+  ],
+  "campaign": "ONE TEAM. ONE PRIDE.",
+  "tagline": "ONE FRANCHISE. MULTIPLE SEASONS. ONE LEGACY."
+}

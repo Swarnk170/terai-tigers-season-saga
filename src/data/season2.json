@@ -1,0 +1,35 @@
+{
+  "season": {
+    "id": "2",
+    "name": "Season 2",
+    "status": "completed"
+  },
+  "hero": {
+    "eyebrow": "FROM THE ARCHIVES",
+    "headline": "THE FIGHT CONTINUES.",
+    "accent": "BUILT TO COMPETE.",
+    "description": "A journey to another final. Explore the resilience and ambition of our second campaign."
+  },
+  "statistics": {
+    "matchesPlayed": null,
+    "matchesWon": null
+  },
+  "achievement": {
+    "title": "Runners-up",
+    "description": "Another final. An unbroken spirit."
+  },
+  "squad": [],
+  "management": [],
+  "matches": [],
+  "auction": {
+    "status": null,
+    "purchasedPlayers": null,
+    "date": null,
+    "photos": []
+  },
+  "awards": [],
+  "gallery": [],
+  "news": [],
+  "sponsors": [],
+  "hallOfFame": []
+}

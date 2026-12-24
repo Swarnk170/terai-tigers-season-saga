@@ -1,0 +1,35 @@
+{
+  "season": {
+    "id": "1",
+    "name": "Season 1",
+    "status": "completed"
+  },
+  "hero": {
+    "eyebrow": "FROM THE ARCHIVES",
+    "headline": "THE FIRST ROAR.",
+    "accent": "CHAMPIONS FOREVER.",
+    "description": "Our first chapter. Our first championship. Relive the season that began the Terai Tigers legacy."
+  },
+  "statistics": {
+    "matchesPlayed": null,
+    "matchesWon": null
+  },
+  "achievement": {
+    "title": "Champions",
+    "description": "Where our legacy began."
+  },
+  "squad": [],
+  "management": [],
+  "matches": [],
+  "auction": {
+    "status": null,
+    "purchasedPlayers": null,
+    "date": null,
+    "photos": []
+  },
+  "awards": [],
+  "gallery": [],
+  "news": [],
+  "sponsors": [],
+  "hallOfFame": []
+}

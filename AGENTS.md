@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Website architecture
+- Keep the supported TanStack Start/React/Tailwind stack and file-based routes; platform deployment depends on it.
+- Store all franchise records in separate JSON files under src/data, loading seasons through an eager glob and registry; future seasons must require no component edits.
+- Keep this site frontend-only with configurable mailto contact, no persistence or sign-in; the owner explicitly chose this scope.
+- Keep shared franchise UI in src/components/franchise and isolated season data passed as props; ownership and squads must never leak between seasons.

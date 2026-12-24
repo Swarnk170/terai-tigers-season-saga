@@ -1,23 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
-});
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
+import { createFileRoute } from '@tanstack/react-router';
+import { Website } from '@/components/franchise/website';
+import stadium from '@/assets/terai-stadium.asset.json';
+export const Route=createFileRoute('/')({head:()=>({meta:[{title:'Terai Tigers | Official Franchise Website'},{name:'description',content:'One franchise. Multiple seasons. One legacy. Explore the Terai Tigers squad, championship history and Terai Premier League seasons.'},{property:'og:title',content:'Terai Tigers — Unleash the Tiger'},{property:'og:description',content:'The official digital home of Terai Tigers. Explore our squad and championship legacy.'},{property:'og:type',content:'website'},{property:'og:image',content:stadium.url},{name:'twitter:image',content:stadium.url},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <Website/>});

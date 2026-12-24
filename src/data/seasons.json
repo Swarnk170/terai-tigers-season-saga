@@ -1,0 +1,26 @@
+{
+  "currentSeasonId": "3",
+  "seasons": [
+    {
+      "id": "1",
+      "name": "Season 1",
+      "year": null,
+      "status": "completed",
+      "dataFile": "season1.json"
+    },
+    {
+      "id": "2",
+      "name": "Season 2",
+      "year": null,
+      "status": "completed",
+      "dataFile": "season2.json"
+    },
+    {
+      "id": "3",
+      "name": "Season 3",
+      "year": null,
+      "status": "current",
+      "dataFile": "season3.json"
+    }
+  ]
+}
