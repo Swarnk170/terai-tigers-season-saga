@@ -5,5 +5,3 @@
 - [x] Add supplied official logo and browser icon; inspect squad poster as a reference.
 - [x] Keep the stadium photograph, as confirmed by the owner.
 - [ ] Real player profiles and contact email — awaiting owner records.
-
-- [x] Add and verify a 2.5-second cinematic opening with skip and reduced-motion support.
