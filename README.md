@@ -16,7 +16,7 @@ Use `bun install`, then `bun run dev`. Run tests with `bun run test --maxWorkers
 - `src/routes/`: homepage and shareable season archive.
 - `src/styles.css`: Midnight Tiger design system, layouts, mobile and reduced-motion rules.
 
-Only verified facts are populated: Season 1 champions, Season 2 runners-up and Season 3 current with 13 purchased players. Dates, years, management names, players and scores are not invented. The stadium background is illustrative generated imagery, not a photograph of a verified team venue. The wordmark is a temporary typographic presentation, not an alternative official logo. The official logo and squad reference poster have not been supplied.
+Only verified facts are populated: Season 1 champions, Season 2 runners-up and Season 3 current with 13 purchased players. Dates, years, management names, players and scores are not invented. The stadium background is illustrative generated imagery, not a photograph of a verified team venue. The supplied official tiger logo is displayed in the navigation and footer and used for the browser icon. The supplied squad poster is a visual reference only: its player and management spaces are blank and provide no identities.
 
 ## Updating the current season
 

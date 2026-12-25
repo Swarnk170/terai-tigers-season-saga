@@ -3,7 +3,7 @@ import { Link } from '@tanstack/react-router';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from '@/components/ui/select';
 import { franchise, registry } from '@/data/season-utils';
-export function Brand() { return <span className="brand">{franchise.logo ? <img src={franchise.logo} alt="Terai Tigers official logo" /> : <span className="brand-type">TERAI<span>TIGERS<span className="brand-dot">.</span></span></span>}<span className="brand-sub">OFFICIAL FRANCHISE</span></span>; }
+export function Brand() { return <span className="brand">{franchise.logo ? <img src={franchise.logo} alt="Terai Tigers official logo" width={55} height={55} /> : <span className="brand-type">TERAI<span>TIGERS<span className="brand-dot">.</span></span></span>}<span className="brand-sub">OFFICIAL FRANCHISE</span></span>; }
 export function Navbar({ seasonId }: { seasonId: string }) {
  const [open,setOpen] = useState(false); const [ready,setReady] = useState(false); const [active,setActive] = useState('home');
  useEffect(() => { setReady(true); const observer = new IntersectionObserver(entries => { for(const entry of entries) if(entry.isIntersecting) setActive(entry.target.id); }, { rootMargin: '-20% 0px -65% 0px' }); document.querySelectorAll('main section[id]').forEach(s => observer.observe(s)); return () => observer.disconnect(); }, [seasonId]);
